@@ -1,0 +1,14 @@
+Functions:
+ - Are actions/verbs that let you do something in the program
+ Arguments:
+ - Input to a function that influences its behaviour
+ Bugs:
+ - Mistakes in a program.
+ Variables:
+ - A container to store a value inside of a program.
+ Comments:
+ - Notes to yourself in your code which the computer ignores.
+ - They can serve as a todo lists to yourself (Pseudocode)
+ String(str):
+ - Sequences of text
+ 
